@@ -1,0 +1,432 @@
+{
+  "schema": "tfg.dataset-pilot-sources/1",
+  "source_repository": "Agentic_Drone_Mission_Control (read-only source; paths are relative to its root)",
+  "executions": [
+    {
+      "execution_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4",
+      "kind": "PREFLIGHT_SEQUENCE",
+      "family_id": "agri_demo_001",
+      "evidence_dir": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24",
+      "vehicle_runs": [
+        {
+          "run_id": "2f7db1f6-ef92-4302-b1ae-ec5566e24757",
+          "report": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+          "mission": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/mission.json"
+        },
+        {
+          "run_id": "febf7c4f-27c8-4486-bd3b-63ce0a5f261a",
+          "report": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+          "mission": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/mission.json"
+        }
+      ],
+      "sequence_plan": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/plan.json",
+      "lifecycle_ops": [
+        "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/lifecycle_ea573287/operation.json",
+        "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/lifecycle_87afe526/operation.json"
+      ],
+      "files": [
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+          "bytes": 139056
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+          "bytes": 1545
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/input.json",
+          "role": "run_input",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+          "bytes": 1545
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json",
+          "role": "run_job",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "3a245c7c29a313768c3f86370bb622ce85b12d58cd67ca09ee99c358900d18d2",
+          "bytes": 2250
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/worker.log",
+          "role": "worker_log",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "a598c068625fbe8d1192195c698c12d791815fdf58e18f666f33c924e775d4e1",
+          "bytes": 203
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+          "bytes": 131755
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+          "bytes": 1545
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/input.json",
+          "role": "run_input",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+          "bytes": 1545
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json",
+          "role": "run_job",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "7056fbcaf187be1d319e841397c5d465ff93bcecb41ae16d4f35fbce92cb1c19",
+          "bytes": 2250
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/worker.log",
+          "role": "worker_log",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "8437417fe8346159d2bd132886ee7e9833b81fabd659c556ac80ff71ed1b577e",
+          "bytes": 203
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/plan.json",
+          "role": "sequence_plan",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "a1821ce7c0d16620af683759049737ace1096d3a18a2202b571567c3ee245e30",
+          "bytes": 2696
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/operation.json",
+          "role": "operation_record",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "0919b52e7c69d010c649a67a03ab8d55a3653296e73c1441b5dbe1756c7027a2",
+          "bytes": 2078
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/coordinator.log",
+          "role": "coordinator_log",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "3c4bb9302484ad8988bb37881ebad201c63d8231c2668e5c529cf16eb7c9aded",
+          "bytes": 192
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/mission_1.json",
+          "role": "sequence_mission_copy",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+          "bytes": 1545
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/mission_2.json",
+          "role": "sequence_mission_copy",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+          "bytes": 1545
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/scenario_summary.json",
+          "role": "scenario_summary",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "d3aa4b22a0b17f3cc837427b184d8a899d944571d0159566da3e054ec9b4257a",
+          "bytes": 3339
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/operator_steps/readiness.json",
+          "role": "readiness_check",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "7a0640b0f8b600f3a733909c2d43fbde3b1664714323d3abe202b6d50c4c8d6d",
+          "bytes": 35497
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/lifecycle_ea573287/operation.json",
+          "role": "operation_record",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "aafc18fe1a82913baf4d6301b3b7b7a313f8b11a121a6a4d03e52208acf2eab4",
+          "bytes": 632
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/lifecycle_87afe526/operation.json",
+          "role": "operation_record",
+          "pinned_by": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/SHA256SUMS",
+          "sha256": "eb886745e84ce812704e1cfb2d8e4cbfbff5754db424736da0734c15f5c623d8",
+          "bytes": 631
+        }
+      ]
+    },
+    {
+      "execution_id": "seq-c6eeb645-17d2-4081-9afb-cecfd23af393",
+      "kind": "PREFLIGHT_SEQUENCE",
+      "family_id": "simulation_navigation_2026_10_18",
+      "evidence_dir": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393",
+      "vehicle_runs": [
+        {
+          "run_id": "467f7ec6-b2a6-4b68-9d97-766d85732f8e",
+          "report": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/report.json",
+          "mission": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/mission.json"
+        },
+        {
+          "run_id": "1b69dfc7-0707-4b68-a009-062610418fe4",
+          "report": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/report.json",
+          "mission": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/mission.json"
+        }
+      ],
+      "sequence_plan": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/plan.json",
+      "lifecycle_ops": [],
+      "files": [
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "d967bc138c2c9a9834ba0a845417139a491c01953bd9690b610a10ac7b155451",
+          "bytes": 8386
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "b9fb6ce534e7704deabcefc4b493c978d7f633f437ab5e2aa894d8332e5e8c74",
+          "bytes": 1736
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/input.json",
+          "role": "run_input",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "b9fb6ce534e7704deabcefc4b493c978d7f633f437ab5e2aa894d8332e5e8c74",
+          "bytes": 1736
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/job.json",
+          "role": "run_job",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "5a7bb17f1acdeaf15936b0658208341c9690b3533a503ac899d2ba1ddc6a1b4c",
+          "bytes": 1869
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/worker.log",
+          "role": "worker_log",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "0d8cf0d08e76615c4d37bde09a687c58c4e27fe07698acede9f3c01a0d5e82d0",
+          "bytes": 203
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "2ab1614fbec51fc827dc108d6cc863c212d0f5595a21c5ff91526791ec259a61",
+          "bytes": 4145
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "ce94effedb4c977b0db3c64e41d4a2b86bba9a78c494cfeda4305d069d54bebb",
+          "bytes": 1717
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/input.json",
+          "role": "run_input",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "ce94effedb4c977b0db3c64e41d4a2b86bba9a78c494cfeda4305d069d54bebb",
+          "bytes": 1717
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/job.json",
+          "role": "run_job",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "9b03a3b4e93029b2c7c2cb519f731220d3da492dd316976a7535e2aaebc1de5a",
+          "bytes": 1867
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/worker.log",
+          "role": "worker_log",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "567980b913ef824073108c14ce0a155d5c9a2f38ee2f38eaa4426076bc776238",
+          "bytes": 202
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/plan.json",
+          "role": "sequence_plan",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "49340c69cb0466ee832d273c6003cc0e03f02b733a0336641b926ce6a3f4c436",
+          "bytes": 1726
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/operation.json",
+          "role": "operation_record",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "1540aadc56680e058b217b9dfc029f0560d54fc8351c0ca5d6310bbfc69268d0",
+          "bytes": 2011
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/coordinator.log",
+          "role": "coordinator_log",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "9db8898f69f034f6efbb0fb45718cc740e843f963025c9b4b704c5a842bd0727",
+          "bytes": 477
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/mission_1.json",
+          "role": "sequence_mission_copy",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "b9fb6ce534e7704deabcefc4b493c978d7f633f437ab5e2aa894d8332e5e8c74",
+          "bytes": 1736
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/mission_2.json",
+          "role": "sequence_mission_copy",
+          "pinned_by": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/manifest_final.json",
+          "sha256": "ce94effedb4c977b0db3c64e41d4a2b86bba9a78c494cfeda4305d069d54bebb",
+          "bytes": 1717
+        }
+      ]
+    },
+    {
+      "execution_id": "run-d4519cab-ebd1-4359-b547-44be38294a6a",
+      "kind": "SINGLE_PREFLIGHT_RUN",
+      "family_id": "prueba_hermes_001",
+      "evidence_dir": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18",
+      "vehicle_runs": [
+        {
+          "run_id": "d4519cab-ebd1-4359-b547-44be38294a6a",
+          "report": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_report.json",
+          "mission": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_mission.json"
+        }
+      ],
+      "sequence_plan": null,
+      "lifecycle_ops": [],
+      "launch_log": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+      "files": [
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "f265cf77fef275c4f0cc600a546dc6a4e339b80116dc3ba97caf0e25c92777a2",
+          "bytes": 7645
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+          "bytes": 1675
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+          "role": "sitl_launch_log",
+          "pinned_by": "simulation/ros2_gazebo/results/legacy_evidence_followup_2026_10_19/preservation_baseline.json",
+          "pin_chain": "simulation/ros2_gazebo/results/legacy_evidence_followup_2026_10_19/manifest.json",
+          "sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+          "bytes": 260442
+        }
+      ]
+    },
+    {
+      "execution_id": "run-f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+      "kind": "SINGLE_PREFLIGHT_RUN",
+      "family_id": "prueba_hermes_001",
+      "evidence_dir": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18",
+      "vehicle_runs": [
+        {
+          "run_id": "f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+          "report": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+          "mission": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_mission.json"
+        }
+      ],
+      "sequence_plan": null,
+      "lifecycle_ops": [],
+      "files": [
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "9d4920a894f17d125918757d527f99560111a3dc3c37cbea508875d4fd2abc1a",
+          "bytes": 8004
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+          "bytes": 1675
+        }
+      ]
+    },
+    {
+      "execution_id": "run-4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4",
+      "kind": "SINGLE_PREFLIGHT_RUN",
+      "family_id": "circuito_relativo_nuevo_001",
+      "evidence_dir": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18",
+      "vehicle_runs": [
+        {
+          "run_id": "4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4",
+          "report": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/report.json",
+          "mission": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/mission.json"
+        }
+      ],
+      "sequence_plan": null,
+      "lifecycle_ops": [],
+      "files": [
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/report.json",
+          "role": "executor_report",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "8137aa9c212fe0b0bfc1d5021ed78cfa2961c4054323df71b4b85157e15ebff3",
+          "bytes": 9434
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/mission.json",
+          "role": "mission_snapshot",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "fee5185407a7f63810a62f652062454f83790aa2b8a7234f869a7d93eda3a936",
+          "bytes": 2192
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/input.json",
+          "role": "run_input",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "fee5185407a7f63810a62f652062454f83790aa2b8a7234f869a7d93eda3a936",
+          "bytes": 2192
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/job.json",
+          "role": "run_job",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "ff9f045c4b7497284158d3821588baa288856b068b124f7b1816d623f39c2c8b",
+          "bytes": 2036
+        },
+        {
+          "path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/preflights/4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4/worker.log",
+          "role": "worker_log",
+          "pinned_by": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/manifest.json",
+          "sha256": "feb27de125307e8a90ec9808db678cf7552f6cbaf286aff72aaaadd04fbada14",
+          "bytes": 203
+        }
+      ]
+    }
+  ],
+  "not_imported": [
+    {
+      "run_id": "7162bce5-3635-4a76-bf02-6a5a22612aab",
+      "reason": "pilot limited to 5 executions; first candidate for the next import (sealed in simulated_vehicle_v2_2026_10_18; family simulation_navigation_2026_10_18)"
+    },
+    {
+      "run_id": "0844c190-59c8-40cf-991e-93cebbd3cf02",
+      "reason": "BLOCKED before execution: no vehicle telemetry"
+    },
+    {
+      "run_id": "d7717942-9b43-45c7-bf3a-65b02bb1155a",
+      "reason": "BLOCKED before execution: no vehicle telemetry"
+    },
+    {
+      "family": "rover_* (Codex)",
+      "reason": "passive diagnostic captures, not executed movement missions"
+    }
+  ]
+}

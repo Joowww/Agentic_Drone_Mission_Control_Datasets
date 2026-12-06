@@ -1,0 +1,168 @@
+[
+  {
+    "execution_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4",
+    "run_id": "2f7db1f6-ef92-4302-b1ae-ec5566e24757",
+    "vehicle_id": "drone_01",
+    "status": "PASSED",
+    "available": {
+      "timestamped_position_reads": 20,
+      "timestamped_status_reads": 32,
+      "other_reads": 1,
+      "commands_with_parameters": 7,
+      "executor_events_untimed": 12,
+      "planned_targets": 3,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity"
+    ]
+  },
+  {
+    "execution_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4",
+    "run_id": "febf7c4f-27c8-4486-bd3b-63ce0a5f261a",
+    "vehicle_id": "drone_02",
+    "status": "PASSED",
+    "available": {
+      "timestamped_position_reads": 18,
+      "timestamped_status_reads": 30,
+      "other_reads": 1,
+      "commands_with_parameters": 7,
+      "executor_events_untimed": 12,
+      "planned_targets": 3,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity"
+    ]
+  },
+  {
+    "execution_id": "seq-c6eeb645-17d2-4081-9afb-cecfd23af393",
+    "run_id": "467f7ec6-b2a6-4b68-9d97-766d85732f8e",
+    "vehicle_id": "drone_01",
+    "status": "PASSED",
+    "available": {
+      "timestamped_position_reads": 0,
+      "timestamped_status_reads": 0,
+      "other_reads": 0,
+      "commands_with_parameters": 0,
+      "executor_events_untimed": 14,
+      "planned_targets": 4,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity",
+      "timestamped_reads_and_command_parameters (no operation log in this report format)"
+    ]
+  },
+  {
+    "execution_id": "seq-c6eeb645-17d2-4081-9afb-cecfd23af393",
+    "run_id": "1b69dfc7-0707-4b68-a009-062610418fe4",
+    "vehicle_id": "drone_02",
+    "status": "ERROR",
+    "available": {
+      "timestamped_position_reads": 0,
+      "timestamped_status_reads": 0,
+      "other_reads": 0,
+      "commands_with_parameters": 0,
+      "executor_events_untimed": 0,
+      "planned_targets": 4,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity",
+      "timestamped_reads_and_command_parameters (no operation log in this report format)"
+    ]
+  },
+  {
+    "execution_id": "run-d4519cab-ebd1-4359-b547-44be38294a6a",
+    "run_id": "d4519cab-ebd1-4359-b547-44be38294a6a",
+    "vehicle_id": "drone_01",
+    "status": "FAILED",
+    "available": {
+      "timestamped_position_reads": 0,
+      "timestamped_status_reads": 0,
+      "other_reads": 0,
+      "commands_with_parameters": 0,
+      "executor_events_untimed": 9,
+      "planned_targets": 4,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity",
+      "timestamped_reads_and_command_parameters (no operation log in this report format)"
+    ]
+  },
+  {
+    "execution_id": "run-f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+    "run_id": "f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+    "vehicle_id": "drone_01",
+    "status": "PASSED",
+    "available": {
+      "timestamped_position_reads": 0,
+      "timestamped_status_reads": 0,
+      "other_reads": 0,
+      "commands_with_parameters": 0,
+      "executor_events_untimed": 14,
+      "planned_targets": 4,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity",
+      "timestamped_reads_and_command_parameters (no operation log in this report format)"
+    ]
+  },
+  {
+    "execution_id": "run-4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4",
+    "run_id": "4bb6a20e-3aff-48ce-8b6f-e66e92a0e6a4",
+    "vehicle_id": "drone_01",
+    "status": "PASSED",
+    "available": {
+      "timestamped_position_reads": 0,
+      "timestamped_status_reads": 0,
+      "other_reads": 0,
+      "commands_with_parameters": 0,
+      "executor_events_untimed": 18,
+      "planned_targets": 6,
+      "execution_start_end_host_utc": true
+    },
+    "absent": [
+      "ardupilot_version",
+      "attitude",
+      "battery",
+      "continuous_trajectory",
+      "physical_vehicle",
+      "velocity",
+      "timestamped_reads_and_command_parameters (no operation log in this report format)"
+    ]
+  }
+]

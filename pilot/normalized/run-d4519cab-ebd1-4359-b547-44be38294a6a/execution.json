@@ -1,0 +1,233 @@
+{
+  "absent_signals": {
+    "ardupilot_version": "not stored in these execution records; project docs accredit V4.8.0-dev (755258db) only for sessions of 20-26/10/2026",
+    "attitude": "not recorded",
+    "battery": "not recorded; a simulated battery would also need a validated model before any energy claim",
+    "continuous_trajectory": "the executor stored sparse reads made while waiting for each step, not a continuous log",
+    "physical_vehicle": "none: every run is ArduPilot SITL in Gazebo",
+    "velocity": "not recorded by the executor (no speed was commanded or measured)"
+  },
+  "clocks": {
+    "elapsed_wall_seconds": "duration of one call measured by the executor host (monotonic per the report clock label)",
+    "host_utc": "UTC wall clock of the host that ran the executor (report clock HOST_UTC_AND_MONOTONIC); start/end of the read or command call, not the instant the autopilot produced the value",
+    "ros_header_stamp": "header.stamp of the ROS message as printed by `ros2 topic echo`; the SITL launch uses use_sim_time where recorded; NOT synchronized with host_utc (no accredited correspondence)"
+  },
+  "data_domain": "SIMULATION_SITL",
+  "execution_id": "run-d4519cab-ebd1-4359-b547-44be38294a6a",
+  "execution_kind": "SINGLE_PREFLIGHT_RUN",
+  "family_id": "prueba_hermes_001",
+  "physical_vehicle": false,
+  "request_and_plan": {
+    "originating_request": null,
+    "originating_request_missing_reason": "the planning conversation/prompt is not copied into the dataset; each vehicle keeps its plan_artifact link (finalization/draft ids and hashes)",
+    "sequence_plan": null
+  },
+  "schema": "tfg.mission-telemetry-dataset/0.1",
+  "split_group": "prueba_hermes_001",
+  "synthetic_test_double": false,
+  "units": {
+    "altitude_amsl_m": "m above mean sea level as reported by the simulated autopilot (simulation datum)",
+    "altitude_error_m": "m, computed by the executor",
+    "altitude_m": "m relative to the mission home / effective home (MissionDefinition)",
+    "horizontal_error_m": "m, computed by the executor",
+    "latitude": "deg (WGS84 as reported by ArduPilot SITL)",
+    "longitude": "deg (WGS84 as reported by ArduPilot SITL)"
+  },
+  "vehicles": [
+    {
+      "coverage": {
+        "commands_with_parameters": 0,
+        "executor_events": 9,
+        "operation_log": {
+          "clock": null,
+          "omitted_operations": null,
+          "present": false,
+          "total_operations": null
+        },
+        "other_reads": 0,
+        "planned_targets": 4,
+        "position_reads": 0,
+        "status_reads": 0
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 395.820226
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.5050285972530544
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": "no timestamped position reads",
+          "value": null
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": null,
+            "position_reads": 0,
+            "span_s": null
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": "fewer than two timestamped position reads",
+          "value": null
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+      "mission_id": "prueba_hermes_001",
+      "mission_sha256_in_report": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": false,
+          "commands_confirmed": true,
+          "completed": false,
+          "count_and_return_flag": false,
+          "event_sequence": false,
+          "identity": true,
+          "landed_and_disarmed": false,
+          "no_failure_or_recovery": false,
+          "position_evidence_consistent": false,
+          "return_home_reached": false,
+          "takeoff_reached": true
+        },
+        "analysis_passed": false,
+        "executor_error": "Waypoint WP3 was not reached within 180 seconds.",
+        "executor_status": "FAILED",
+        "reasons": [
+          "Executor error: Waypoint WP3 was not reached within 180 seconds.",
+          "Acceptance criterion failed: completed",
+          "Acceptance criterion failed: no_failure_or_recovery",
+          "Acceptance criterion failed: count_and_return_flag",
+          "Acceptance criterion failed: event_sequence",
+          "Acceptance criterion failed: all_waypoints_reached",
+          "Acceptance criterion failed: return_home_reached",
+          "Acceptance criterion failed: landed_and_disarmed",
+          "Acceptance criterion failed: position_evidence_consistent"
+        ],
+        "stage": "analyze",
+        "status": "FAILED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": null
+      },
+      "physical_vehicle": false,
+      "plan_artifact": null,
+      "positions_recorded_by_executor": {
+        "final_position": null,
+        "launch_position": null,
+        "simulation_origin": null
+      },
+      "run_id": "d4519cab-ebd1-4359-b547-44be38294a6a",
+      "simulated_interface": "v1",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_mission.json",
+          "original_sha256": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+          "pointer": "",
+          "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_report.json",
+          "original_sha256": "f265cf77fef275c4f0cc600a546dc6a4e339b80116dc3ba97caf0e25c92777a2",
+          "pointer": "",
+          "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/e44903a2-0405-4ea5-99c7-7233ce0ea333/source_report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-17T14:20:15.065679+00:00",
+        "execution_started_at": "2026-10-17T14:13:39.245453+00:00",
+        "finished_at": "2026-10-17T14:20:15.068040+00:00",
+        "started_at": "2026-10-17T14:13:31.626518+00:00"
+      },
+      "vehicle_id": "drone_01"
+    }
+  ],
+  "versions_and_config": {
+    "ardupilot_version": null,
+    "ardupilot_version_missing_reason": "not stored in these execution records; project docs accredit V4.8.0-dev (755258db) only for sessions of 20-26/10/2026",
+    "simulation_profile": null,
+    "sitl_launch_log": {
+      "association": "conserved as failed_wp3_simulation.log next to failed_wp3_report.json (same run) in virtual_preflight_2026_10_17; the log carries no run_id, so the link is by that evidence, not by an internal identifier",
+      "fields": {
+        "command": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:9",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "arducopter"
+        },
+        "defaults": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:15",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "/root/ardu_ws/install/ardupilot_sitl/share/ardupilot_sitl/config/default_params/copter.parm,/root/ardu_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/config/gazebo-iris-gimbal.parm,/root/ardu_ws/install/ardupilot_sitl/share/ardupilot_sitl/config/default_params/dds_udp.parm,/root/ardu_ws/install/ardupilot_sitl/share/ardupilot_sitl/config/default_params/dds_use_ns.parm"
+        },
+        "model": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:10",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "json"
+        },
+        "namespace": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:3",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "drone1"
+        },
+        "speedup": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:11",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "1"
+        },
+        "synthetic_clock": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:18",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "True"
+        },
+        "sysid": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:19",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "1"
+        },
+        "use_sim_time": {
+          "source": {
+            "original_path": "simulation/ros2_gazebo/results/virtual_preflight_2026_10_17/failed_wp3_simulation.log",
+            "original_sha256": "f0f6470adeb26a7d9804127bf1d887a7694eff4cd0479a205a1897226e65daca",
+            "pointer": "line:17",
+            "raw_path": "raw/run-d4519cab-ebd1-4359-b547-44be38294a6a/virtual_preflight_2026_10_17/failed_wp3_simulation.log"
+          },
+          "value": "True"
+        }
+      }
+    }
+  }
+}

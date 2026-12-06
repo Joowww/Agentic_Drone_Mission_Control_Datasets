@@ -1,0 +1,344 @@
+{
+  "absent_signals": {
+    "ardupilot_version": "not stored in these execution records; project docs accredit V4.8.0-dev (755258db) only for sessions of 20-26/10/2026",
+    "attitude": "not recorded",
+    "battery": "not recorded; a simulated battery would also need a validated model before any energy claim",
+    "continuous_trajectory": "the executor stored sparse reads made while waiting for each step, not a continuous log",
+    "physical_vehicle": "none: every run is ArduPilot SITL in Gazebo",
+    "velocity": "not recorded by the executor (no speed was commanded or measured)"
+  },
+  "clocks": {
+    "elapsed_wall_seconds": "duration of one call measured by the executor host (monotonic per the report clock label)",
+    "host_utc": "UTC wall clock of the host that ran the executor (report clock HOST_UTC_AND_MONOTONIC); start/end of the read or command call, not the instant the autopilot produced the value",
+    "ros_header_stamp": "header.stamp of the ROS message as printed by `ros2 topic echo`; the SITL launch uses use_sim_time where recorded; NOT synchronized with host_utc (no accredited correspondence)"
+  },
+  "data_domain": "SIMULATION_SITL",
+  "execution_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4",
+  "execution_kind": "PREFLIGHT_SEQUENCE",
+  "family_id": "agri_demo_001",
+  "physical_vehicle": false,
+  "request_and_plan": {
+    "originating_request": null,
+    "originating_request_missing_reason": "the planning conversation/prompt is not copied into the dataset; each vehicle keeps its plan_artifact link (finalization/draft ids and hashes)",
+    "sequence_plan": {
+      "authorization_scope": "These two ordered snapshots only; SITL; no further flights or hardware",
+      "authorization_source": "OPERATOR_DECLARED_VIA_AGENT",
+      "children": [
+        {
+          "index": 0,
+          "run_id": "2f7db1f6-ef92-4302-b1ae-ec5566e24757"
+        },
+        {
+          "index": 1,
+          "run_id": "febf7c4f-27c8-4486-bd3b-63ce0a5f261a"
+        }
+      ],
+      "request_key": "agri-demo-001-h2-r01",
+      "sequence_id": "6628bc51-e232-45f5-901e-f5fdeb05c6f4",
+      "source": {
+        "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/plan.json",
+        "original_sha256": "a1821ce7c0d16620af683759049737ace1096d3a18a2202b571567c3ee245e30",
+        "pointer": "",
+        "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/sequence/plan.json"
+      }
+    }
+  },
+  "schema": "tfg.mission-telemetry-dataset/0.1",
+  "split_group": "agri_demo_001",
+  "synthetic_test_double": false,
+  "units": {
+    "altitude_amsl_m": "m above mean sea level as reported by the simulated autopilot (simulation datum)",
+    "altitude_error_m": "m, computed by the executor",
+    "altitude_m": "m relative to the mission home / effective home (MissionDefinition)",
+    "horizontal_error_m": "m, computed by the executor",
+    "latitude": "deg (WGS84 as reported by ArduPilot SITL)",
+    "longitude": "deg (WGS84 as reported by ArduPilot SITL)"
+  },
+  "vehicles": [
+    {
+      "coverage": {
+        "commands_with_parameters": 7,
+        "executor_events": 12,
+        "operation_log": {
+          "clock": "HOST_UTC_AND_MONOTONIC",
+          "omitted_operations": 0,
+          "present": true,
+          "total_operations": 60
+        },
+        "other_reads": 1,
+        "planned_targets": 3,
+        "position_reads": 20,
+        "status_reads": 32
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 253.758056
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.20696954242378213
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": null,
+          "value": [
+            584.1900024414062,
+            589.260009765625
+          ]
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": 80.05,
+            "position_reads": 20,
+            "span_s": 240.047
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": null,
+          "value": 35.128
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+      "mission_id": "agri_demo_001_h1_sector_a",
+      "mission_sha256_in_report": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": true,
+          "commands_confirmed": true,
+          "completed": true,
+          "count_and_return_flag": true,
+          "event_sequence": true,
+          "identity": true,
+          "landed_and_disarmed": true,
+          "no_failure_or_recovery": true,
+          "position_evidence_consistent": true,
+          "return_home_reached": true,
+          "takeoff_reached": true
+        },
+        "analysis_passed": true,
+        "executor_error": null,
+        "executor_status": "COMPLETED",
+        "reasons": [],
+        "stage": "analyze",
+        "status": "PASSED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": 2
+      },
+      "physical_vehicle": false,
+      "plan_artifact": {
+        "artifact_id": "a4f7db20-2da2-46b4-8279-0e0dfb5eeff5",
+        "draft_id": "8658f6f2-6ba4-41bb-ab7f-f58a80f652ce",
+        "kind": "finalization",
+        "mission_sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+        "record_sha256": "95206448443779d5fab360cb82e6a6971da25ff411bb7c1e3d46245ca21aba14"
+      },
+      "positions_recorded_by_executor": {
+        "final_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326599121094,
+          "longitude": 149.1652069091797
+        },
+        "launch_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652069091797
+        },
+        "simulation_origin": {
+          "altitude_amsl_m": 584.0,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652374267578
+        }
+      },
+      "run_id": "2f7db1f6-ef92-4302-b1ae-ec5566e24757",
+      "simulated_interface": "v1",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/mission.json",
+          "original_sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+          "pointer": "",
+          "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+          "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+          "pointer": "",
+          "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-24T12:55:42.138208+00:00",
+        "execution_started_at": "2026-10-24T12:51:28.380152+00:00",
+        "finished_at": "2026-10-24T12:55:42.149639+00:00",
+        "started_at": "2026-10-24T12:51:18.368178+00:00"
+      },
+      "vehicle_id": "drone_01"
+    },
+    {
+      "coverage": {
+        "commands_with_parameters": 7,
+        "executor_events": 12,
+        "operation_log": {
+          "clock": "HOST_UTC_AND_MONOTONIC",
+          "omitted_operations": 0,
+          "present": true,
+          "total_operations": 56
+        },
+        "other_reads": 1,
+        "planned_targets": 3,
+        "position_reads": 18,
+        "status_reads": 30
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 240.661834
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.8483499652447414
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": null,
+          "value": [
+            584.1900024414062,
+            589.2699584960938
+          ]
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": 78.672,
+            "position_reads": 18,
+            "span_s": 219.473
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": null,
+          "value": 34.45
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+      "mission_id": "agri_demo_001_h1_sector_b",
+      "mission_sha256_in_report": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": true,
+          "commands_confirmed": true,
+          "completed": true,
+          "count_and_return_flag": true,
+          "event_sequence": true,
+          "identity": true,
+          "landed_and_disarmed": true,
+          "no_failure_or_recovery": true,
+          "position_evidence_consistent": true,
+          "return_home_reached": true,
+          "takeoff_reached": true
+        },
+        "analysis_passed": true,
+        "executor_error": null,
+        "executor_status": "COMPLETED",
+        "reasons": [],
+        "stage": "analyze",
+        "status": "PASSED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": 2
+      },
+      "physical_vehicle": false,
+      "plan_artifact": {
+        "artifact_id": "f505f7ad-df2e-42cb-90d6-6420929fe3e6",
+        "draft_id": "4707cbd6-3dd4-42e3-a1e2-a175d12a62a6",
+        "kind": "finalization",
+        "mission_sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+        "record_sha256": "fcf2a28961483eda14793d4897a712d69e545e8df24604f0bbd8e4a820f159e4"
+      },
+      "positions_recorded_by_executor": {
+        "final_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326599121094,
+          "longitude": 149.16526794433594
+        },
+        "launch_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.16526794433594
+        },
+        "simulation_origin": {
+          "altitude_amsl_m": 584.0,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652374267578
+        }
+      },
+      "run_id": "febf7c4f-27c8-4486-bd3b-63ce0a5f261a",
+      "simulated_interface": "v2",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/mission.json",
+          "original_sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+          "pointer": "",
+          "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+          "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+          "pointer": "",
+          "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-24T12:59:50.905810+00:00",
+        "execution_started_at": "2026-10-24T12:55:50.243976+00:00",
+        "finished_at": "2026-10-24T12:59:50.916176+00:00",
+        "started_at": "2026-10-24T12:51:18.376933+00:00"
+      },
+      "vehicle_id": "drone_02"
+    }
+  ],
+  "versions_and_config": {
+    "ardupilot_version": null,
+    "ardupilot_version_missing_reason": "not stored in these execution records; project docs accredit V4.8.0-dev (755258db) only for sessions of 20-26/10/2026",
+    "lifecycle_operations": [
+      {
+        "action": "start",
+        "finished_at": "2026-10-24T12:49:50.687770+00:00",
+        "gui": true,
+        "profile": "two_drones",
+        "source": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/lifecycle_ea573287/operation.json",
+          "original_sha256": "aafc18fe1a82913baf4d6301b3b7b7a313f8b11a121a6a4d03e52208acf2eab4",
+          "pointer": "",
+          "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/lifecycle_ea573287/operation.json"
+        },
+        "started_at": "2026-10-24T12:49:30.573511+00:00",
+        "state": "FINISHED"
+      },
+      {
+        "action": "stop",
+        "finished_at": "2026-10-24T13:00:40.456396+00:00",
+        "gui": true,
+        "profile": "two_drones",
+        "source": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/lifecycle_87afe526/operation.json",
+          "original_sha256": "eb886745e84ce812704e1cfb2d8e4cbfbff5754db424736da0734c15f5c623d8",
+          "pointer": "",
+          "raw_path": "raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/lifecycle_87afe526/operation.json"
+        },
+        "started_at": "2026-10-24T13:00:22.195562+00:00",
+        "state": "FINISHED"
+      }
+    ],
+    "simulation_profile": [
+      "two_drones"
+    ]
+  }
+}

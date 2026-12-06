@@ -1,0 +1,269 @@
+{
+  "absent_signals": {
+    "ardupilot_version": "not stored in these execution records; project docs accredit V4.8.0-dev (755258db) only for sessions of 20-26/10/2026",
+    "attitude": "not recorded",
+    "battery": "not recorded; a simulated battery would also need a validated model before any energy claim",
+    "continuous_trajectory": "the executor stored sparse reads made while waiting for each step, not a continuous log",
+    "physical_vehicle": "none: every run is ArduPilot SITL in Gazebo",
+    "velocity": "not recorded by the executor (no speed was commanded or measured)"
+  },
+  "clocks": {
+    "elapsed_wall_seconds": "duration of one call measured by the executor host (monotonic per the report clock label)",
+    "host_utc": "UTC wall clock of the host that ran the executor (report clock HOST_UTC_AND_MONOTONIC); start/end of the read or command call, not the instant the autopilot produced the value",
+    "ros_header_stamp": "header.stamp of the ROS message as printed by `ros2 topic echo`; the SITL launch uses use_sim_time where recorded; NOT synchronized with host_utc (no accredited correspondence)"
+  },
+  "data_domain": "SIMULATION_SITL",
+  "execution_id": "seq-c6eeb645-17d2-4081-9afb-cecfd23af393",
+  "execution_kind": "PREFLIGHT_SEQUENCE",
+  "family_id": "simulation_navigation_2026_10_18",
+  "physical_vehicle": false,
+  "request_and_plan": {
+    "originating_request": null,
+    "originating_request_missing_reason": "the planning conversation/prompt is not copied into the dataset; each vehicle keeps its plan_artifact link (finalization/draft ids and hashes)",
+    "sequence_plan": {
+      "authorization_scope": "These two ordered snapshots only; SITL; no further flights or hardware",
+      "authorization_source": "OPERATOR_DECLARED_VIA_AGENT",
+      "children": [
+        {
+          "index": 0,
+          "run_id": "467f7ec6-b2a6-4b68-9d97-766d85732f8e"
+        },
+        {
+          "index": 1,
+          "run_id": "1b69dfc7-0707-4b68-a009-062610418fe4"
+        }
+      ],
+      "request_key": "joel-secuencia-sitl-01",
+      "sequence_id": "c6eeb645-17d2-4081-9afb-cecfd23af393",
+      "source": {
+        "original_path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/plan.json",
+        "original_sha256": "49340c69cb0466ee832d273c6003cc0e03f02b733a0336641b926ce6a3f4c436",
+        "pointer": "",
+        "raw_path": "raw/seq-c6eeb645-17d2-4081-9afb-cecfd23af393/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflight_sequences/c6eeb645-17d2-4081-9afb-cecfd23af393/plan.json"
+      }
+    }
+  },
+  "schema": "tfg.mission-telemetry-dataset/0.1",
+  "split_group": "simulation_navigation_2026_10_18",
+  "synthetic_test_double": false,
+  "units": {
+    "altitude_amsl_m": "m above mean sea level as reported by the simulated autopilot (simulation datum)",
+    "altitude_error_m": "m, computed by the executor",
+    "altitude_m": "m relative to the mission home / effective home (MissionDefinition)",
+    "horizontal_error_m": "m, computed by the executor",
+    "latitude": "deg (WGS84 as reported by ArduPilot SITL)",
+    "longitude": "deg (WGS84 as reported by ArduPilot SITL)"
+  },
+  "vehicles": [
+    {
+      "coverage": {
+        "commands_with_parameters": 0,
+        "executor_events": 14,
+        "operation_log": {
+          "clock": null,
+          "omitted_operations": null,
+          "present": false,
+          "total_operations": null
+        },
+        "other_reads": 0,
+        "planned_targets": 4,
+        "position_reads": 0,
+        "status_reads": 0
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 235.144404
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.22777375324517357
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": "no timestamped position reads",
+          "value": null
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": null,
+            "position_reads": 0,
+            "span_s": null
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": "fewer than two timestamped position reads",
+          "value": null
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "b9fb6ce534e7704deabcefc4b493c978d7f633f437ab5e2aa894d8332e5e8c74",
+      "mission_id": "simulation_navigation_3waypoint_001",
+      "mission_sha256_in_report": "b9fb6ce534e7704deabcefc4b493c978d7f633f437ab5e2aa894d8332e5e8c74",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": true,
+          "commands_confirmed": true,
+          "completed": true,
+          "count_and_return_flag": true,
+          "event_sequence": true,
+          "identity": true,
+          "landed_and_disarmed": true,
+          "no_failure_or_recovery": true,
+          "position_evidence_consistent": true,
+          "return_home_reached": true,
+          "takeoff_reached": true
+        },
+        "analysis_passed": true,
+        "executor_error": null,
+        "executor_status": "COMPLETED",
+        "reasons": [],
+        "stage": "analyze",
+        "status": "PASSED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": 3
+      },
+      "physical_vehicle": false,
+      "plan_artifact": null,
+      "positions_recorded_by_executor": {
+        "final_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652069091797
+        },
+        "launch_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652069091797
+        },
+        "simulation_origin": {
+          "altitude_amsl_m": 584.0,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652374267578
+        }
+      },
+      "run_id": "467f7ec6-b2a6-4b68-9d97-766d85732f8e",
+      "simulated_interface": "v1",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/mission.json",
+          "original_sha256": "b9fb6ce534e7704deabcefc4b493c978d7f633f437ab5e2aa894d8332e5e8c74",
+          "pointer": "",
+          "raw_path": "raw/seq-c6eeb645-17d2-4081-9afb-cecfd23af393/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/report.json",
+          "original_sha256": "d967bc138c2c9a9834ba0a845417139a491c01953bd9690b610a10ac7b155451",
+          "pointer": "",
+          "raw_path": "raw/seq-c6eeb645-17d2-4081-9afb-cecfd23af393/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/467f7ec6-b2a6-4b68-9d97-766d85732f8e/report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-18T21:18:42.176815+00:00",
+        "execution_started_at": "2026-10-18T21:14:47.032411+00:00",
+        "finished_at": "2026-10-18T21:18:42.180468+00:00",
+        "started_at": "2026-10-18T21:14:36.477416+00:00"
+      },
+      "vehicle_id": "drone_01"
+    },
+    {
+      "coverage": {
+        "commands_with_parameters": 0,
+        "executor_events": 0,
+        "operation_log": {
+          "clock": null,
+          "omitted_operations": null,
+          "present": false,
+          "total_operations": null
+        },
+        "other_reads": 0,
+        "planned_targets": 4,
+        "position_reads": 0,
+        "status_reads": 0
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 18.574868
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": "no reached events with an error value",
+          "value": null
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": "no timestamped position reads",
+          "value": null
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": null,
+            "position_reads": 0,
+            "span_s": null
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": "fewer than two timestamped position reads",
+          "value": null
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "ce94effedb4c977b0db3c64e41d4a2b86bba9a78c494cfeda4305d069d54bebb",
+      "mission_id": "simulation_navigation_drone02",
+      "mission_sha256_in_report": "ce94effedb4c977b0db3c64e41d4a2b86bba9a78c494cfeda4305d069d54bebb",
+      "outcome": {
+        "analysis_checks": null,
+        "analysis_passed": null,
+        "executor_error": null,
+        "executor_status": null,
+        "reasons": [
+          "Executor raised FlightControlError: ROS2 command failed with return code 124:\n; outcome unknown."
+        ],
+        "stage": "execute",
+        "status": "ERROR",
+        "tolerances": null,
+        "waypoints_completed": null
+      },
+      "physical_vehicle": false,
+      "plan_artifact": null,
+      "positions_recorded_by_executor": {
+        "final_position": null,
+        "launch_position": null,
+        "simulation_origin": null
+      },
+      "run_id": "1b69dfc7-0707-4b68-a009-062610418fe4",
+      "simulated_interface": "v2",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/mission.json",
+          "original_sha256": "ce94effedb4c977b0db3c64e41d4a2b86bba9a78c494cfeda4305d069d54bebb",
+          "pointer": "",
+          "raw_path": "raw/seq-c6eeb645-17d2-4081-9afb-cecfd23af393/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/report.json",
+          "original_sha256": "2ab1614fbec51fc827dc108d6cc863c212d0f5595a21c5ff91526791ec259a61",
+          "pointer": "",
+          "raw_path": "raw/seq-c6eeb645-17d2-4081-9afb-cecfd23af393/sequential_preflight_diagnostic_2026_10_18/c6eeb645-17d2-4081-9afb-cecfd23af393/artifacts/missions/generated/preflights/1b69dfc7-0707-4b68-a009-062610418fe4/report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-18T21:19:09.141109+00:00",
+        "execution_started_at": "2026-10-18T21:18:50.566241+00:00",
+        "finished_at": "2026-10-18T21:19:09.143212+00:00",
+        "started_at": "2026-10-18T21:14:36.484712+00:00"
+      },
+      "vehicle_id": "drone_02"
+    }
+  ],
+  "versions_and_config": {
+    "ardupilot_version": null,
+    "ardupilot_version_missing_reason": "not stored in these execution records; project docs accredit V4.8.0-dev (755258db) only for sessions of 20-26/10/2026",
+    "simulation_profile": null
+  }
+}

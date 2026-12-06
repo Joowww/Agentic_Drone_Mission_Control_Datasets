@@ -1,0 +1,276 @@
+{
+  "builds_on": "pilot 0.1 (raw copies referenced, not copied)",
+  "clocks": {
+    "elapsed_wall_seconds": "duration of one call measured by the executor host (monotonic per the report clock label)",
+    "host_utc": "UTC wall clock of the host that ran the executor (report clock HOST_UTC_AND_MONOTONIC); start/end of the read or command call, not the instant the autopilot produced the value",
+    "ros_header_stamp": "header.stamp of the ROS message as printed by `ros2 topic echo`; the SITL launch uses use_sim_time where recorded; NOT synchronized with host_utc (no accredited correspondence)"
+  },
+  "corrects": {
+    "kept_unchanged_at": "pilot_v0_2/",
+    "revision": "0.2",
+    "what": "durations.vehicles[].intervals.flying_flag_observed: the 0.2 bounds used the outer ends of the true reads and the inner ends of the false reads, so they were not conservative and read as accredited; 0.2.1 gives a conditional estimate with explicit hypotheses and value_s null"
+  },
+  "data_domain": "SIMULATION_SITL",
+  "durations": {
+    "clock": "host_utc of the executor/coordinator host; no ROS/simulation time used",
+    "clock_note": "No accredited correspondence between ROS header stamps and host UTC exists in these records. The different advance of the two clocks between reads is an observation of these records; it does not show that synchronization is impossible in general, and its cause is not attributed here.",
+    "sequence": null,
+    "sequence_missing_reason": "single run: there is no sequence record",
+    "vehicles": [
+      {
+        "intervals": {
+          "after_execute": {
+            "clock": "host_utc",
+            "from": "2026-10-17T20:24:17.152507+00:00",
+            "meaning": "analysis, report and run bookkeeping after execute",
+            "missing_reason": null,
+            "to": "2026-10-17T20:24:17.155436+00:00",
+            "value_s": 0.002929
+          },
+          "execute_before_first_command": {
+            "clock": "host_utc",
+            "from": "2026-10-17T20:20:29.886764+00:00",
+            "meaning": "inside execute: before the first control command (initial reads)",
+            "missing_reason": "no operation log in this report format (before 24/10/2026): no per-operation timestamps",
+            "to": null,
+            "value_s": null
+          },
+          "execute_node": {
+            "clock": "host_utc",
+            "from": "2026-10-17T20:20:29.886764+00:00",
+            "meaning": "the executor's execute node of this vehicle (reads, commands and waits until landing, failure or exception); not motion time",
+            "missing_reason": null,
+            "to": "2026-10-17T20:24:17.152507+00:00",
+            "value_s": 227.265743
+          },
+          "first_command_to_execute_end": {
+            "clock": "host_utc",
+            "from": null,
+            "meaning": "inside execute: from the first control command to the end of the node; includes waits for each stage; not motion time",
+            "missing_reason": "no operation log in this report format (before 24/10/2026): no per-operation timestamps",
+            "to": "2026-10-17T20:24:17.152507+00:00",
+            "value_s": null
+          },
+          "flying_flag_observed": {
+            "clock": "host_utc start/end of the executor's status reads; ROS header stamps are listed, not used",
+            "conditional_range_s": null,
+            "hypotheses": [
+              "H1: each read's 'flying' value describes the vehicle at some instant inside that read's host-UTC window [host_utc_start, host_utc_end]. NOT accredited: the instant the autopilot produced the message is unknown and its ROS header stamp has no accredited correspondence with host UTC.",
+              "H2: the flag did not change between consecutive reads that returned the same value (unobserved gaps up to max_unobserved_gap_s).",
+              "H3: there is one continuous flying episode (consistent with the single false->true and true->false transitions observed, but only under H2).",
+              "H4: 'flying' is the field of ardupilot_msgs/Status as published; it is the autopilot's own flag, not a measured motion or airborne duration."
+            ],
+            "note": "the autopilot's 'flying' flag as sampled by the executor; not a measured motion duration",
+            "status": "UNKNOWN",
+            "value_missing_reason": "no operation log in this report format (before 24/10/2026): no per-operation timestamps",
+            "value_s": null
+          },
+          "preparation": {
+            "clock": "host_utc",
+            "from": "2026-10-17T20:20:21.929421+00:00",
+            "meaning": "snapshot, validate, check_readiness and compatibility before the execute node",
+            "missing_reason": null,
+            "to": "2026-10-17T20:20:29.886764+00:00",
+            "value_s": 7.957343
+          },
+          "queued_before_run": {
+            "clock": "host_utc",
+            "from": null,
+            "meaning": "from run record creation to run start",
+            "missing_reason": "no run job record (job.json) for this run",
+            "to": null,
+            "value_s": null
+          },
+          "run_total": {
+            "clock": "host_utc",
+            "from": null,
+            "meaning": "this vehicle's run from worker start to worker finish",
+            "missing_reason": "no run job record (job.json) for this run",
+            "to": null,
+            "value_s": null
+          }
+        },
+        "run_id": "f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+        "timestamps": {
+          "execute_finished_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+              "original_sha256": "9d4920a894f17d125918757d527f99560111a3dc3c37cbea508875d4fd2abc1a",
+              "pointer": "/transitions/4/finished_at",
+              "raw_path": "pilot/raw/run-f5f55084-5af6-4e58-ab1a-ce30a13832b3/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json"
+            },
+            "value": "2026-10-17T20:24:17.152507+00:00"
+          },
+          "execute_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+              "original_sha256": "9d4920a894f17d125918757d527f99560111a3dc3c37cbea508875d4fd2abc1a",
+              "pointer": "/transitions/4/started_at",
+              "raw_path": "pilot/raw/run-f5f55084-5af6-4e58-ab1a-ce30a13832b3/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json"
+            },
+            "value": "2026-10-17T20:20:29.886764+00:00"
+          },
+          "first_command_sent_at": null,
+          "report_written_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+              "original_sha256": "9d4920a894f17d125918757d527f99560111a3dc3c37cbea508875d4fd2abc1a",
+              "pointer": "/transitions/6/finished_at",
+              "raw_path": "pilot/raw/run-f5f55084-5af6-4e58-ab1a-ce30a13832b3/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json"
+            },
+            "value": "2026-10-17T20:24:17.155436+00:00"
+          },
+          "run_created_at": null,
+          "run_finished_at": null,
+          "run_started_at": null,
+          "snapshot_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+              "original_sha256": "9d4920a894f17d125918757d527f99560111a3dc3c37cbea508875d4fd2abc1a",
+              "pointer": "/transitions/0/started_at",
+              "raw_path": "pilot/raw/run-f5f55084-5af6-4e58-ab1a-ce30a13832b3/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json"
+            },
+            "value": "2026-10-17T20:20:21.929421+00:00"
+          }
+        },
+        "vehicle_id": "drone_01"
+      }
+    ]
+  },
+  "execution_id": "run-f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+  "execution_kind": "SINGLE_PREFLIGHT_RUN",
+  "family_id": "prueba_hermes_001",
+  "orientation_convention": {
+    "convention": "as published by AP_DDS at ArduPilot 755258db (AP_DDS_Client.cpp, update_topic GeoPoseStamped): AHRS quaternion converted from NED to ENU following ROS REP 103; header.frame_id is reported separately. Kept as published: no Euler angles are derived here (the axis order and the intrinsic/extrinsic convention would have to be fixed first)",
+    "representation": "unit quaternion, fields x, y, z, w of geometry_msgs/Quaternion inside geographic_msgs/GeoPoseStamped (ROS)"
+  },
+  "physical_vehicle": false,
+  "schema": "tfg.mission-telemetry-dataset/0.2.1",
+  "split_group": "prueba_hermes_001",
+  "synthetic_test_double": false,
+  "units": {
+    "altitude_amsl_m": "m above mean sea level as reported by the simulated autopilot (simulation datum)",
+    "altitude_error_m": "m, computed by the executor",
+    "altitude_m": "m relative to the mission home / effective home (MissionDefinition)",
+    "horizontal_error_m": "m, computed by the executor",
+    "latitude": "deg (WGS84 as reported by ArduPilot SITL)",
+    "longitude": "deg (WGS84 as reported by ArduPilot SITL)"
+  },
+  "vehicles": [
+    {
+      "coverage": {
+        "commands_with_parameters": 0,
+        "executor_events": 14,
+        "operation_log": {
+          "clock": null,
+          "omitted_operations": null,
+          "present": false,
+          "total_operations": null
+        },
+        "other_reads": 0,
+        "planned_targets": 4,
+        "position_reads": 0,
+        "status_reads": 0
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 227.265168
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.48068103430828996
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": "no timestamped position reads",
+          "value": null
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": null,
+            "position_reads": 0,
+            "span_s": null
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": "fewer than two timestamped position reads",
+          "value": null
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+      "mission_id": "prueba_hermes_001",
+      "mission_sha256_in_report": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": true,
+          "commands_confirmed": true,
+          "completed": true,
+          "count_and_return_flag": true,
+          "event_sequence": true,
+          "identity": true,
+          "landed_and_disarmed": true,
+          "no_failure_or_recovery": true,
+          "position_evidence_consistent": true,
+          "return_home_reached": true,
+          "takeoff_reached": true
+        },
+        "analysis_passed": true,
+        "executor_error": null,
+        "executor_status": "COMPLETED",
+        "reasons": [],
+        "stage": "analyze",
+        "status": "PASSED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": 3
+      },
+      "physical_vehicle": false,
+      "plan_artifact": null,
+      "positions_recorded_by_executor": {
+        "final_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652069091797
+        },
+        "launch_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652069091797
+        },
+        "simulation_origin": {
+          "altitude_amsl_m": 584.0,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652374267578
+        }
+      },
+      "run_id": "f5f55084-5af6-4e58-ab1a-ce30a13832b3",
+      "simulated_interface": "v1",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_mission.json",
+          "original_sha256": "2366d5a2c38f092e7ce5b01220f49463001dbf8164db6706899ff26beb9d56d1",
+          "pointer": "",
+          "raw_path": "pilot/raw/run-f5f55084-5af6-4e58-ab1a-ce30a13832b3/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json",
+          "original_sha256": "9d4920a894f17d125918757d527f99560111a3dc3c37cbea508875d4fd2abc1a",
+          "pointer": "",
+          "raw_path": "pilot/raw/run-f5f55084-5af6-4e58-ab1a-ce30a13832b3/hermes_conversational_2026_10_18/artifacts/missions/generated/revisions/proposals/ae3bf4c2-3a56-4402-89b9-020e6232d5cf/source_report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-17T20:24:17.152489+00:00",
+        "execution_started_at": "2026-10-17T20:20:29.887321+00:00",
+        "finished_at": "2026-10-17T20:24:17.155436+00:00",
+        "started_at": "2026-10-17T20:20:20.241103+00:00"
+      },
+      "vehicle_id": "drone_01"
+    }
+  ]
+}

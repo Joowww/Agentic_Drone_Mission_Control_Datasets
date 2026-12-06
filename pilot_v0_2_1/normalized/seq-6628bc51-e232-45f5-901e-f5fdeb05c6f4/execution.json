@@ -1,0 +1,743 @@
+{
+  "builds_on": "pilot 0.1 (raw copies referenced, not copied)",
+  "clocks": {
+    "elapsed_wall_seconds": "duration of one call measured by the executor host (monotonic per the report clock label)",
+    "host_utc": "UTC wall clock of the host that ran the executor (report clock HOST_UTC_AND_MONOTONIC); start/end of the read or command call, not the instant the autopilot produced the value",
+    "ros_header_stamp": "header.stamp of the ROS message as printed by `ros2 topic echo`; the SITL launch uses use_sim_time where recorded; NOT synchronized with host_utc (no accredited correspondence)"
+  },
+  "corrects": {
+    "kept_unchanged_at": "pilot_v0_2/",
+    "revision": "0.2",
+    "what": "durations.vehicles[].intervals.flying_flag_observed: the 0.2 bounds used the outer ends of the true reads and the inner ends of the false reads, so they were not conservative and read as accredited; 0.2.1 gives a conditional estimate with explicit hypotheses and value_s null"
+  },
+  "data_domain": "SIMULATION_SITL",
+  "durations": {
+    "clock": "host_utc of the executor/coordinator host; no ROS/simulation time used",
+    "clock_note": "No accredited correspondence between ROS header stamps and host UTC exists in these records. The different advance of the two clocks between reads is an observation of these records; it does not show that synchronization is impossible in general, and its cause is not attributed here.",
+    "sequence": {
+      "admission_to_finish": {
+        "clock": "host_utc",
+        "from": "2026-10-24T12:51:18.386453+00:00",
+        "meaning": "whole sequence: admission (record creation) to coordinator finish; includes every vehicle's run and waits",
+        "missing_reason": null,
+        "to": "2026-10-24T12:59:51.127955+00:00",
+        "value_s": 512.741502
+      },
+      "admitted_at": {
+        "source": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/operation.json",
+          "original_sha256": "0919b52e7c69d010c649a67a03ab8d55a3653296e73c1441b5dbe1756c7027a2",
+          "pointer": "/created_at",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/sequence/operation.json"
+        },
+        "value": "2026-10-24T12:51:18.386453+00:00"
+      },
+      "finished_at": {
+        "source": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/operation.json",
+          "original_sha256": "0919b52e7c69d010c649a67a03ab8d55a3653296e73c1441b5dbe1756c7027a2",
+          "pointer": "/finished_at",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/sequence/operation.json"
+        },
+        "value": "2026-10-24T12:59:51.127955+00:00"
+      },
+      "job_state": "FINISHED",
+      "result_status": "PASSED",
+      "start_to_finish": {
+        "clock": "host_utc",
+        "from": "2026-10-24T12:51:20.049210+00:00",
+        "meaning": "coordinator start to coordinator finish",
+        "missing_reason": null,
+        "to": "2026-10-24T12:59:51.127955+00:00",
+        "value_s": 511.078745
+      },
+      "started_at": {
+        "source": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/sequence/operation.json",
+          "original_sha256": "0919b52e7c69d010c649a67a03ab8d55a3653296e73c1441b5dbe1756c7027a2",
+          "pointer": "/started_at",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/sequence/operation.json"
+        },
+        "value": "2026-10-24T12:51:20.049210+00:00"
+      }
+    },
+    "sequence_missing_reason": null,
+    "vehicles": [
+      {
+        "intervals": {
+          "after_execute": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:55:42.138216+00:00",
+            "meaning": "analysis, report and run bookkeeping after execute",
+            "missing_reason": null,
+            "to": "2026-10-24T12:55:42.159162+00:00",
+            "value_s": 0.020946
+          },
+          "execute_before_first_command": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:28.379267+00:00",
+            "meaning": "inside execute: before the first control command (initial reads)",
+            "missing_reason": null,
+            "to": "2026-10-24T12:51:43.282975+00:00",
+            "value_s": 14.903708
+          },
+          "execute_node": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:28.379267+00:00",
+            "meaning": "the executor's execute node of this vehicle (reads, commands and waits until landing, failure or exception); not motion time",
+            "missing_reason": null,
+            "to": "2026-10-24T12:55:42.138216+00:00",
+            "value_s": 253.758949
+          },
+          "first_command_to_execute_end": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:43.282975+00:00",
+            "meaning": "inside execute: from the first control command to the end of the node; includes waits for each stage; not motion time",
+            "missing_reason": null,
+            "to": "2026-10-24T12:55:42.138216+00:00",
+            "value_s": 238.855241
+          },
+          "flying_flag_observed": {
+            "clock": "host_utc start/end of the executor's status reads; ROS header stamps are listed, not used",
+            "conditional_range_s": {
+              "lower": 202.467558,
+              "lower_method": "host_utc_start of the last flying=true read minus host_utc_end of the first flying=true read (the shortest span consistent with H1-H3)",
+              "upper": 220.120526,
+              "upper_method": "host_utc_end of the first flying=false read after minus host_utc_start of the last flying=false read before (the longest span consistent with H1-H3)"
+            },
+            "hypotheses": [
+              "H1: each read's 'flying' value describes the vehicle at some instant inside that read's host-UTC window [host_utc_start, host_utc_end]. NOT accredited: the instant the autopilot produced the message is unknown and its ROS header stamp has no accredited correspondence with host UTC.",
+              "H2: the flag did not change between consecutive reads that returned the same value (unobserved gaps up to max_unobserved_gap_s).",
+              "H3: there is one continuous flying episode (consistent with the single false->true and true->false transitions observed, but only under H2).",
+              "H4: 'flying' is the field of ardupilot_msgs/Status as published; it is the autopilot's own flag, not a measured motion or airborne duration."
+            ],
+            "note": "the autopilot's 'flying' flag as sampled by the executor; not a measured motion duration",
+            "observed_pattern": {
+              "contiguous_true": true,
+              "flying_true_reads": 29,
+              "max_unobserved_gap_s": 7.274595,
+              "status_reads_in_window": 31
+            },
+            "status": "CONDITIONAL_ESTIMATE",
+            "supporting_reads": {
+              "first_false_after": {
+                "flying": false,
+                "host_utc_end": "2026-10-24T12:55:39.803905+00:00",
+                "host_utc_start": "2026-10-24T12:55:37.302610+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/51",
+                "ros_header_stamp": {
+                  "nanosec": 375396000,
+                  "sec": 1792846230
+                }
+              },
+              "first_true": {
+                "flying": true,
+                "host_utc_end": "2026-10-24T12:52:10.612957+00:00",
+                "host_utc_start": "2026-10-24T12:52:05.899614+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/6",
+                "ros_header_stamp": {
+                  "nanosec": 505986000,
+                  "sec": 1792846198
+                }
+              },
+              "last_false_before": {
+                "flying": false,
+                "host_utc_end": "2026-10-24T12:52:01.787544+00:00",
+                "host_utc_start": "2026-10-24T12:51:59.683379+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/4",
+                "ros_header_stamp": {
+                  "nanosec": 285406000,
+                  "sec": 1792846197
+                }
+              },
+              "last_true": {
+                "flying": true,
+                "host_utc_end": "2026-10-24T12:55:35.302427+00:00",
+                "host_utc_start": "2026-10-24T12:55:33.080515+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/50",
+                "ros_header_stamp": {
+                  "nanosec": 668371000,
+                  "sec": 1792846229
+                }
+              }
+            },
+            "value_missing_reason": "not determinable from these records; only the conditional range below holds, and only under H1-H4",
+            "value_s": null
+          },
+          "preparation": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:20.118026+00:00",
+            "meaning": "snapshot, validate, check_readiness and compatibility before the execute node",
+            "missing_reason": null,
+            "to": "2026-10-24T12:51:28.379267+00:00",
+            "value_s": 8.261241
+          },
+          "queued_before_run": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:20.049210+00:00",
+            "meaning": "from sequence start to this vehicle's run start (includes earlier vehicles' runs in the sequence)",
+            "missing_reason": null,
+            "to": "2026-10-24T12:51:20.091720+00:00",
+            "value_s": 0.04251
+          },
+          "run_total": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:20.091720+00:00",
+            "meaning": "this vehicle's run from worker start to worker finish",
+            "missing_reason": null,
+            "to": "2026-10-24T12:55:42.159162+00:00",
+            "value_s": 262.067442
+          }
+        },
+        "run_id": "2f7db1f6-ef92-4302-b1ae-ec5566e24757",
+        "timestamps": {
+          "execute_finished_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+              "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+              "pointer": "/transitions/4/finished_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+            },
+            "value": "2026-10-24T12:55:42.138216+00:00"
+          },
+          "execute_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+              "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+              "pointer": "/transitions/4/started_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+            },
+            "value": "2026-10-24T12:51:28.379267+00:00"
+          },
+          "first_command_sent_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+              "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+              "pointer": "/executor_result/operation_diagnostics/initial/2/started_at_utc",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+            },
+            "value": "2026-10-24T12:51:43.282975+00:00"
+          },
+          "report_written_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+              "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+              "pointer": "/transitions/6/finished_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+            },
+            "value": "2026-10-24T12:55:42.149639+00:00"
+          },
+          "run_created_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json",
+              "original_sha256": "3a245c7c29a313768c3f86370bb622ce85b12d58cd67ca09ee99c358900d18d2",
+              "pointer": "/created_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json"
+            },
+            "value": "2026-10-24T12:51:18.368178+00:00"
+          },
+          "run_finished_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json",
+              "original_sha256": "3a245c7c29a313768c3f86370bb622ce85b12d58cd67ca09ee99c358900d18d2",
+              "pointer": "/finished_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json"
+            },
+            "value": "2026-10-24T12:55:42.159162+00:00"
+          },
+          "run_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json",
+              "original_sha256": "3a245c7c29a313768c3f86370bb622ce85b12d58cd67ca09ee99c358900d18d2",
+              "pointer": "/started_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/job.json"
+            },
+            "value": "2026-10-24T12:51:20.091720+00:00"
+          },
+          "snapshot_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+              "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+              "pointer": "/transitions/0/started_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+            },
+            "value": "2026-10-24T12:51:20.118026+00:00"
+          }
+        },
+        "vehicle_id": "drone_01"
+      },
+      {
+        "intervals": {
+          "after_execute": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:59:50.905822+00:00",
+            "meaning": "analysis, report and run bookkeeping after execute",
+            "missing_reason": null,
+            "to": "2026-10-24T12:59:50.926228+00:00",
+            "value_s": 0.020406
+          },
+          "execute_before_first_command": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:55:50.242958+00:00",
+            "meaning": "inside execute: before the first control command (initial reads)",
+            "missing_reason": null,
+            "to": "2026-10-24T12:56:11.086499+00:00",
+            "value_s": 20.843541
+          },
+          "execute_node": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:55:50.242958+00:00",
+            "meaning": "the executor's execute node of this vehicle (reads, commands and waits until landing, failure or exception); not motion time",
+            "missing_reason": null,
+            "to": "2026-10-24T12:59:50.905822+00:00",
+            "value_s": 240.662864
+          },
+          "first_command_to_execute_end": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:56:11.086499+00:00",
+            "meaning": "inside execute: from the first control command to the end of the node; includes waits for each stage; not motion time",
+            "missing_reason": null,
+            "to": "2026-10-24T12:59:50.905822+00:00",
+            "value_s": 219.819323
+          },
+          "flying_flag_observed": {
+            "clock": "host_utc start/end of the executor's status reads; ROS header stamps are listed, not used",
+            "conditional_range_s": {
+              "lower": 178.697263,
+              "lower_method": "host_utc_start of the last flying=true read minus host_utc_end of the first flying=true read (the shortest span consistent with H1-H3)",
+              "upper": 198.612048,
+              "upper_method": "host_utc_end of the first flying=false read after minus host_utc_start of the last flying=false read before (the longest span consistent with H1-H3)"
+            },
+            "hypotheses": [
+              "H1: each read's 'flying' value describes the vehicle at some instant inside that read's host-UTC window [host_utc_start, host_utc_end]. NOT accredited: the instant the autopilot produced the message is unknown and its ROS header stamp has no accredited correspondence with host UTC.",
+              "H2: the flag did not change between consecutive reads that returned the same value (unobserved gaps up to max_unobserved_gap_s).",
+              "H3: there is one continuous flying episode (consistent with the single false->true and true->false transitions observed, but only under H2).",
+              "H4: 'flying' is the field of ardupilot_msgs/Status as published; it is the autopilot's own flag, not a measured motion or airborne duration."
+            ],
+            "note": "the autopilot's 'flying' flag as sampled by the executor; not a measured motion duration",
+            "observed_pattern": {
+              "contiguous_true": true,
+              "flying_true_reads": 27,
+              "max_unobserved_gap_s": 8.021704,
+              "status_reads_in_window": 29
+            },
+            "status": "CONDITIONAL_ESTIMATE",
+            "supporting_reads": {
+              "first_false_after": {
+                "flying": false,
+                "host_utc_end": "2026-10-24T12:59:47.384529+00:00",
+                "host_utc_start": "2026-10-24T12:59:43.918536+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/100",
+                "ros_header_stamp": {
+                  "nanosec": 408825000,
+                  "sec": 1792846269
+                }
+              },
+              "first_true": {
+                "flying": true,
+                "host_utc_end": "2026-10-24T12:56:39.458657+00:00",
+                "host_utc_start": "2026-10-24T12:56:37.251528+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/59",
+                "ros_header_stamp": {
+                  "nanosec": 770787000,
+                  "sec": 1792846239
+                }
+              },
+              "last_false_before": {
+                "flying": false,
+                "host_utc_end": "2026-10-24T12:56:32.496941+00:00",
+                "host_utc_start": "2026-10-24T12:56:28.772481+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/57",
+                "ros_header_stamp": {
+                  "nanosec": 556195000,
+                  "sec": 1792846238
+                }
+              },
+              "last_true": {
+                "flying": true,
+                "host_utc_end": "2026-10-24T12:59:41.918349+00:00",
+                "host_utc_start": "2026-10-24T12:59:38.155920+00:00",
+                "record_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/samples/99",
+                "ros_header_stamp": {
+                  "nanosec": 701063000,
+                  "sec": 1792846268
+                }
+              }
+            },
+            "value_missing_reason": "not determinable from these records; only the conditional range below holds, and only under H1-H4",
+            "value_s": null
+          },
+          "preparation": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:55:42.234628+00:00",
+            "meaning": "snapshot, validate, check_readiness and compatibility before the execute node",
+            "missing_reason": null,
+            "to": "2026-10-24T12:55:50.242958+00:00",
+            "value_s": 8.00833
+          },
+          "queued_before_run": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:51:20.049210+00:00",
+            "meaning": "from sequence start to this vehicle's run start (includes earlier vehicles' runs in the sequence)",
+            "missing_reason": null,
+            "to": "2026-10-24T12:55:42.221844+00:00",
+            "value_s": 262.172634
+          },
+          "run_total": {
+            "clock": "host_utc",
+            "from": "2026-10-24T12:55:42.221844+00:00",
+            "meaning": "this vehicle's run from worker start to worker finish",
+            "missing_reason": null,
+            "to": "2026-10-24T12:59:50.926228+00:00",
+            "value_s": 248.704384
+          }
+        },
+        "run_id": "febf7c4f-27c8-4486-bd3b-63ce0a5f261a",
+        "timestamps": {
+          "execute_finished_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+              "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+              "pointer": "/transitions/4/finished_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+            },
+            "value": "2026-10-24T12:59:50.905822+00:00"
+          },
+          "execute_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+              "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+              "pointer": "/transitions/4/started_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+            },
+            "value": "2026-10-24T12:55:50.242958+00:00"
+          },
+          "first_command_sent_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+              "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+              "pointer": "/executor_result/operation_diagnostics/initial/2/started_at_utc",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+            },
+            "value": "2026-10-24T12:56:11.086499+00:00"
+          },
+          "report_written_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+              "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+              "pointer": "/transitions/6/finished_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+            },
+            "value": "2026-10-24T12:59:50.916176+00:00"
+          },
+          "run_created_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json",
+              "original_sha256": "7056fbcaf187be1d319e841397c5d465ff93bcecb41ae16d4f35fbce92cb1c19",
+              "pointer": "/created_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json"
+            },
+            "value": "2026-10-24T12:51:18.376933+00:00"
+          },
+          "run_finished_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json",
+              "original_sha256": "7056fbcaf187be1d319e841397c5d465ff93bcecb41ae16d4f35fbce92cb1c19",
+              "pointer": "/finished_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json"
+            },
+            "value": "2026-10-24T12:59:50.926228+00:00"
+          },
+          "run_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json",
+              "original_sha256": "7056fbcaf187be1d319e841397c5d465ff93bcecb41ae16d4f35fbce92cb1c19",
+              "pointer": "/started_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/job.json"
+            },
+            "value": "2026-10-24T12:55:42.221844+00:00"
+          },
+          "snapshot_started_at": {
+            "source": {
+              "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+              "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+              "pointer": "/transitions/0/started_at",
+              "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+            },
+            "value": "2026-10-24T12:55:42.234628+00:00"
+          }
+        },
+        "vehicle_id": "drone_02"
+      }
+    ]
+  },
+  "execution_id": "seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4",
+  "execution_kind": "PREFLIGHT_SEQUENCE",
+  "family_id": "agri_demo_001",
+  "orientation_convention": {
+    "convention": "as published by AP_DDS at ArduPilot 755258db (AP_DDS_Client.cpp, update_topic GeoPoseStamped): AHRS quaternion converted from NED to ENU following ROS REP 103; header.frame_id is reported separately. Kept as published: no Euler angles are derived here (the axis order and the intrinsic/extrinsic convention would have to be fixed first)",
+    "representation": "unit quaternion, fields x, y, z, w of geometry_msgs/Quaternion inside geographic_msgs/GeoPoseStamped (ROS)"
+  },
+  "physical_vehicle": false,
+  "schema": "tfg.mission-telemetry-dataset/0.2.1",
+  "split_group": "agri_demo_001",
+  "synthetic_test_double": false,
+  "units": {
+    "altitude_amsl_m": "m above mean sea level as reported by the simulated autopilot (simulation datum)",
+    "altitude_error_m": "m, computed by the executor",
+    "altitude_m": "m relative to the mission home / effective home (MissionDefinition)",
+    "horizontal_error_m": "m, computed by the executor",
+    "latitude": "deg (WGS84 as reported by ArduPilot SITL)",
+    "longitude": "deg (WGS84 as reported by ArduPilot SITL)"
+  },
+  "vehicles": [
+    {
+      "coverage": {
+        "commands_with_parameters": 7,
+        "executor_events": 12,
+        "operation_log": {
+          "clock": "HOST_UTC_AND_MONOTONIC",
+          "omitted_operations": 0,
+          "present": true,
+          "total_operations": 60
+        },
+        "other_reads": 1,
+        "planned_targets": 3,
+        "position_reads": 20,
+        "status_reads": 32
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 253.758056
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.20696954242378213
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": null,
+          "value": [
+            584.1900024414062,
+            589.260009765625
+          ]
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": 80.05,
+            "position_reads": 20,
+            "span_s": 240.047
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": null,
+          "value": 35.128
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+      "mission_id": "agri_demo_001_h1_sector_a",
+      "mission_sha256_in_report": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": true,
+          "commands_confirmed": true,
+          "completed": true,
+          "count_and_return_flag": true,
+          "event_sequence": true,
+          "identity": true,
+          "landed_and_disarmed": true,
+          "no_failure_or_recovery": true,
+          "position_evidence_consistent": true,
+          "return_home_reached": true,
+          "takeoff_reached": true
+        },
+        "analysis_passed": true,
+        "executor_error": null,
+        "executor_status": "COMPLETED",
+        "reasons": [],
+        "stage": "analyze",
+        "status": "PASSED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": 2
+      },
+      "physical_vehicle": false,
+      "plan_artifact": {
+        "artifact_id": "a4f7db20-2da2-46b4-8279-0e0dfb5eeff5",
+        "draft_id": "8658f6f2-6ba4-41bb-ab7f-f58a80f652ce",
+        "kind": "finalization",
+        "mission_sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+        "record_sha256": "95206448443779d5fab360cb82e6a6971da25ff411bb7c1e3d46245ca21aba14"
+      },
+      "positions_recorded_by_executor": {
+        "final_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326599121094,
+          "longitude": 149.1652069091797
+        },
+        "launch_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652069091797
+        },
+        "simulation_origin": {
+          "altitude_amsl_m": 584.0,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652374267578
+        }
+      },
+      "run_id": "2f7db1f6-ef92-4302-b1ae-ec5566e24757",
+      "simulated_interface": "v1",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/mission.json",
+          "original_sha256": "321ad647ab9c2af536905d541675580df20e0e7a5e9be129841c8f894166b30d",
+          "pointer": "",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json",
+          "original_sha256": "183a68b92db7c03543066f0ddbb6de5524870866a854ca237b69ed92d4088864",
+          "pointer": "",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_1_2f7db1f6/report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-24T12:55:42.138208+00:00",
+        "execution_started_at": "2026-10-24T12:51:28.380152+00:00",
+        "finished_at": "2026-10-24T12:55:42.149639+00:00",
+        "started_at": "2026-10-24T12:51:18.368178+00:00"
+      },
+      "vehicle_id": "drone_01"
+    },
+    {
+      "coverage": {
+        "commands_with_parameters": 7,
+        "executor_events": 12,
+        "operation_log": {
+          "clock": "HOST_UTC_AND_MONOTONIC",
+          "omitted_operations": 0,
+          "present": true,
+          "total_operations": 56
+        },
+        "other_reads": 1,
+        "planned_targets": 3,
+        "position_reads": 18,
+        "status_reads": 30
+      },
+      "metrics": {
+        "execution_duration_s": {
+          "method": "execution_finished_at - execution_started_at of the report (host_utc)",
+          "missing_reason": null,
+          "value": 240.661834
+        },
+        "executor_max_horizontal_error_m": {
+          "method": "maximum of horizontal_error_m computed by the executor over its *_REACHED events (copied, not recomputed); executor tolerance applies",
+          "missing_reason": null,
+          "value": 0.8483499652447414
+        },
+        "sampled_altitude_amsl_range_m": {
+          "method": "min/max of altitude_amsl_m over the position reads",
+          "missing_reason": null,
+          "value": [
+            584.1900024414062,
+            589.2699584960938
+          ]
+        },
+        "sampled_horizontal_path_m": {
+          "coverage": {
+            "max_gap_s": 78.672,
+            "position_reads": 18,
+            "span_s": 219.473
+          },
+          "method": "sum of straight distances between consecutive position reads ordered by host_utc_start; local linear model 111320 m/deg with cos(latitude); sparse reads: a lower bound of the flown path, not a trajectory",
+          "missing_reason": null,
+          "value": 34.45
+        }
+      },
+      "mission_file_matches_report": true,
+      "mission_file_sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+      "mission_id": "agri_demo_001_h1_sector_b",
+      "mission_sha256_in_report": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+      "outcome": {
+        "analysis_checks": {
+          "all_waypoints_reached": true,
+          "commands_confirmed": true,
+          "completed": true,
+          "count_and_return_flag": true,
+          "event_sequence": true,
+          "identity": true,
+          "landed_and_disarmed": true,
+          "no_failure_or_recovery": true,
+          "position_evidence_consistent": true,
+          "return_home_reached": true,
+          "takeoff_reached": true
+        },
+        "analysis_passed": true,
+        "executor_error": null,
+        "executor_status": "COMPLETED",
+        "reasons": [],
+        "stage": "analyze",
+        "status": "PASSED",
+        "tolerances": {
+          "altitude_m": 0.75,
+          "horizontal_m": 1.0
+        },
+        "waypoints_completed": 2
+      },
+      "physical_vehicle": false,
+      "plan_artifact": {
+        "artifact_id": "f505f7ad-df2e-42cb-90d6-6420929fe3e6",
+        "draft_id": "4707cbd6-3dd4-42e3-a1e2-a175d12a62a6",
+        "kind": "finalization",
+        "mission_sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+        "record_sha256": "fcf2a28961483eda14793d4897a712d69e545e8df24604f0bbd8e4a820f159e4"
+      },
+      "positions_recorded_by_executor": {
+        "final_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326599121094,
+          "longitude": 149.16526794433594
+        },
+        "launch_position": {
+          "altitude_amsl_m": 584.1900024414062,
+          "latitude": -35.36326217651367,
+          "longitude": 149.16526794433594
+        },
+        "simulation_origin": {
+          "altitude_amsl_m": 584.0,
+          "latitude": -35.36326217651367,
+          "longitude": 149.1652374267578
+        }
+      },
+      "run_id": "febf7c4f-27c8-4486-bd3b-63ce0a5f261a",
+      "simulated_interface": "v2",
+      "sources": {
+        "mission": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/mission.json",
+          "original_sha256": "079e25a302423996f168b65c8b2e03157fda0c9ad9b743fb64e8ea7b8c955472",
+          "pointer": "",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/mission.json"
+        },
+        "report": {
+          "original_path": "simulation/ros2_gazebo/results/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json",
+          "original_sha256": "f7884a1c52341d5cb5c7e9cda62695bbbf3e3e7fc1d7e9d68bc4ee92b2785850",
+          "pointer": "",
+          "raw_path": "pilot/raw/seq-6628bc51-e232-45f5-901e-f5fdeb05c6f4/agri_demo_h2_2026_10_24/child_2_febf7c4f/report.json"
+        }
+      },
+      "timing_host_utc": {
+        "execution_finished_at": "2026-10-24T12:59:50.905810+00:00",
+        "execution_started_at": "2026-10-24T12:55:50.243976+00:00",
+        "finished_at": "2026-10-24T12:59:50.916176+00:00",
+        "started_at": "2026-10-24T12:51:18.376933+00:00"
+      },
+      "vehicle_id": "drone_02"
+    }
+  ]
+}
