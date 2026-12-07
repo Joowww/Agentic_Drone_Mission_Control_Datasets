@@ -17,7 +17,7 @@ no la cerró.
 | `mission_id`, `split_group` | Misión ejecutada. **Separar entrenamiento y evaluación por `split_group`**, nunca por vehículo ni por ejecución: las ejecuciones de una misión comparten planes |
 | `data_kind`, `backend` | `REAL_SITL`, `ARDUPILOT_SITL_NATIVE_ISOLATED` |
 | `approval_mode` | `OPERATIONAL` cuando el operador aprobó cada vehículo |
-| `started_utc`, `ended_utc` | Decisiones `RUN_START` y `RUN_END` del coordinador (UTC del anfitrión) |
+| `started_utc`, `ended_utc`, `time_source` | Decisiones `RUN_START` y `RUN_END` del coordinador (UTC del anfitrión). Las ejecuciones anteriores al 28/11 no tienen esas decisiones: se usan la primera y la última decisión registradas, y `time_source` lo indica |
 | `global_status` | `COMPLETED`, `FAILED` o `INCOMPLETE`, tal como lo registró el coordinador |
 | `n_vehicles`, `vehicles_completed` | Vehículos de la ejecución y cuántos terminaron `COMPLETED` |
 | `fault_injection` | Fallo inyectado a propósito (JSON; `{}` si no hay ninguno) |
