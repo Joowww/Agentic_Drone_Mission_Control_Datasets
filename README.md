@@ -1,4 +1,4 @@
-# Agentic Drone Mission Control — Datasets (piloto 0.1)
+# Agentic Drone Mission Control — Datasets
 
 Dataset de telemetría de misiones ejecutadas, enlazada con la misión que se ejecutó y con su resultado. Este primer **piloto** importa de forma reproducible registros que ya existían en el proyecto [Agentic_Drone_Mission_Control](https://github.com/Joowww/Agentic_Drone_Mission_Control). Ese repositorio es **solo una fuente de lectura**: no se modificó.
 
@@ -36,6 +36,18 @@ Los dos drones de una secuencia son **una sola ejecución** con dos vehículos a
 - **Configuración:** `run-d4519cab` incluye la configuración de su log de lanzamiento SITL (`use_sim_time`, reloj sintético, sysid y parámetros por defecto), con su número de línea.
 
 **Tamaño:** `pilot/` ocupa 1,4 MB en 75 archivos: copias originales de 0,9 MB (44 archivos, 657 KB de datos) y normalizado más procedencia y resúmenes de unos 0,4 MB.
+
+## Versión 1.0 multivehículo (`multivehicle_v1/`, 7/12/2026)
+
+21 ejecuciones multivehículo (2 drones + 1 rover) en **ArduPilot SITL** con aprobación del operador: 63 ejecuciones
+de vehículo, 14 445 filas de telemetría MAVLink y 3 misiones (grupos de separación). Las ejecuciones son del 26/11
+al 7/12. Cada ejecución está enlazada con su misión, su resultado y su revisión. Diccionario:
+`docs/DATA_DICTIONARY_MULTIVEHICLE_V1.md`.
+
+```bash
+python3 tools/build_multivehicle_v1.py multivehicle_v1 ../Agentic_Drone_Mission_Control/evaluation/multivehicle_sitl_runs/runs ~/tfg-multivehicle-demo-runs/runs --annotations ../Agentic_Drone_Mission_Control/evaluation/multivehicle_sitl_runs/ANNOTATIONS.json
+python3 -m unittest tests.test_multivehicle_v1 -v
+```
 
 ## Estructura
 
