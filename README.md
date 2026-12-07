@@ -2,7 +2,7 @@
 
 Dataset de telemetría de misiones ejecutadas, enlazada con la misión que se ejecutó y con su resultado. Este primer **piloto** importa de forma reproducible registros que ya existían en el proyecto [Agentic_Drone_Mission_Control](https://github.com/Joowww/Agentic_Drone_Mission_Control). Ese repositorio es **solo una fuente de lectura**: no se modificó.
 
-**Estado:** piloto local, sin publicar y **sin licencia elegida**. No se ha entrenado ningún modelo y no se afirma ninguna mejora de predicción.
+**Estado:** publicado tal cual en GitHub. No se ha entrenado ningún modelo y no se afirma ninguna mejora de predicción.
 
 ## Contenido
 
@@ -120,14 +120,8 @@ run-4bb6a20e  circuito_relativo_nuevo_001      drone_01  PASSED       471.3     
 - **Petición original:** el prompt o la conversación de planificación no se copia. Cada vehículo conserva el enlace a su artefacto de planificación (ids y hashes).
 - **Tamaño:** 5 ejecuciones y 4 grupos no permiten entrenar ni evaluar. El piloto fija el formato y la procedencia.
 
-## Pendiente antes de publicar
+## Publicación
 
-- **Licencia del dataset** (sin elegir).
-- **Revisión de las copias originales en `pilot/raw/`:**
-  - 17 contienen rutas absolutas del equipo de origen (`/home/joelm/…`);
-  - los planes de secuencia incluyen la declaración de autorización del operador, con su nombre;
-  - el log de lanzamiento SITL contiene salida de ArduPilot y ROS.
-  - Hay que decidir si se publican tal cual, se excluyen o se publica una versión redactada (que sería un derivado, no el original).
-- **Permiso y condiciones:** las fuentes son evidencias del proyecto, incluidas entregas cerradas de Codex. Hay que confirmar que se pueden publicar.
-- **Datos de terceros:** no hay datasets externos ni material de terceros copiado aparte del texto de log mencionado.
-- **Versionado:** primer commit y etiqueta del piloto (no hechos).
+Publicado tal cual el 7/12/2026 por decisión del autor, sin licencia explícita (igual que el repositorio de código).
+Las copias originales de `pilot/raw/` se conservan sin redactar: incluyen rutas del equipo de origen
+(`/home/joelm/…`), el nombre del operador en las declaraciones de autorización y salida de ArduPilot y ROS.
